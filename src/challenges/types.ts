@@ -12,4 +12,6 @@ type Order = {
   status: "pending" | "delivered" | "cancelled";
 };
 
-export type { Product, Order };
+type QuantitySelectorProps = { price: number; stock: number };
+
+export type { Product, Order, QuantitySelectorProps };

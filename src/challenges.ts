@@ -2,6 +2,7 @@ import EmployeeBadge from "./challenges/01-react-basics/001-employee-badge/page"
 import TeamDirectory from "./challenges/01-react-basics/002-team-directory/page";
 import ProductList from "./challenges/01-react-basics/003-product-stock-list/page";
 import OrderList from "./challenges/01-react-basics/004-order-summary/page";
+import QuantitySelector from "./challenges/02-state/001-quantity-selector/page";
 
 export const challenges = [
   {
@@ -35,4 +36,12 @@ export const challenges = [
       "Create a reusable React component that displays a list of orders with their customer, amount, and status using TypeScript props.",
     component: OrderList,
   },
+  {
+    id: 5,
+    title: "Quantity Selector",
+    level: "Easy",
+    description:
+      "Create a reusable React component that allows users to select a quantity for a product.",
+    component: QuantitySelector,
+  }
 ];
