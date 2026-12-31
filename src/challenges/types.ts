@@ -14,4 +14,9 @@ type Order = {
 
 type QuantitySelectorProps = { price: number; stock: number };
 
-export type { Product, Order, QuantitySelectorProps };
+type ProductSearchProps = {
+  id: number;
+  title: string;
+};
+
+export type { Product, Order, ProductSearchProps, QuantitySelectorProps };
