@@ -1,17 +1,18 @@
 import EmployeeBadge from "./challenges/01-react-basics/001-employee-badge/page";
 import TeamDirectory from "./challenges/01-react-basics/002-team-directory/page";
 import ProductList from "./challenges/01-react-basics/003-product-stock-list/page";
+import OrderList from "./challenges/01-react-basics/004-order-summary/page";
 
 export const challenges = [
   {
-    id: 2,
+    id: 1,
     title: "Employee Badge",
     level: "Easy",
     description: "Implement modal functionality with React.",
     component: EmployeeBadge,
   },
   {
-    id: 3,
+    id: 2,
     title: "Team Directory",
     level: "Easy",
     description:
@@ -19,11 +20,19 @@ export const challenges = [
     component: TeamDirectory,
   },
   {
-    id: 4,
+    id: 3,
     title: "Product Stock List",
     level: "Easy",
     description:
       "Create a reusable React component that displays a list of products with their name, price, and stock status using TypeScript props.",
     component: ProductList,
+  },
+  {
+    id: 4,
+    title: "Order Summary",
+    level: "Easy",
+    description:
+      "Create a reusable React component that displays a list of orders with their customer, amount, and status using TypeScript props.",
+    component: OrderList,
   },
 ];

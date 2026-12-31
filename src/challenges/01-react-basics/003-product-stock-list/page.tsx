@@ -1,3 +1,6 @@
+// Propleme Title = Product Stock List
+// Proplem Description = Create a reusable React component that displays a list of products with their name, price, and stock status using TypeScript props.
+
 import ProductList from "./ProductList";
 
 const products = [

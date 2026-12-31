@@ -5,4 +5,11 @@ type Product = {
   stock: number;
 };
 
-export type { Product };
+type Order = {
+  id: number;
+  customer: string;
+  amount: number;
+  status: "pending" | "delivered" | "cancelled";
+};
+
+export type { Product, Order };
