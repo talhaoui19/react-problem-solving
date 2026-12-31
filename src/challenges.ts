@@ -1,5 +1,5 @@
 import Counter from "./challenges/01-counter/Counter";
-import EmployeeBadge from "./challenges/01-react-basics/001-employee-badge/App";
+import EmployeeBadge from "./challenges/01-react-basics/001-employee-badge/page";
 import TeamDirectory from "./challenges/01-react-basics/002-team-directory/page";
 import ProductList from "./challenges/01-react-basics/003-product-stock-list/page";
 // import TodoList from "./challenges/TodoList";
