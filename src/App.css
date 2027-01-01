@@ -88,7 +88,7 @@ footer {
   margin-top: 40px;
   text-align: center;
   color: #94a3b8;
-  font-size: 13px;
+  font-size: 16px;
 }
 
 @media (max-width: 550px) {
@@ -116,4 +116,3 @@ input {
   border: 1px solid #e2e8f0;
   box-sizing: border-box;
 }
-

@@ -43,7 +43,7 @@ function App() {
         </section>
       )}
 
-      <footer>Built with React & TypeScript</footer>
+      <footer>Built with React & TypeScript | with talhaoui saber</footer>
     </main>
   );
 }
