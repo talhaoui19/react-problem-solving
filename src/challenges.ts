@@ -4,6 +4,7 @@ import ProductList from "./challenges/01-react-basics/003-product-stock-list/pag
 import OrderList from "./challenges/01-react-basics/004-order-summary/page";
 import QuantitySelector from "./challenges/02-state/001-quantity-selector/page";
 import ProductSearch from "./challenges/02-state/002-live-product-search/page";
+import TagsManager from "./challenges/02-state/003-product-tags-manager/page";
 
 export const challenges = [
   {
@@ -52,5 +53,13 @@ export const challenges = [
     description:
       "Create a reusable React component that allows users to search for products in real-time.",
     component: ProductSearch,
-  }
+  },
+  {
+    id: 7,
+    title: "Product Tags Manager",
+    level: "Easy",
+    description:
+      "Create a reusable React component that allows users to manage product tags.",
+    component: TagsManager,
+  },
 ];
