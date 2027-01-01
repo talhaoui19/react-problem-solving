@@ -5,6 +5,7 @@ import OrderList from "./challenges/01-react-basics/004-order-summary/page";
 import QuantitySelector from "./challenges/02-state/001-quantity-selector/page";
 import ProductSearch from "./challenges/02-state/002-live-product-search/page";
 import TagsManager from "./challenges/02-state/003-product-tags-manager/page";
+import ShoppingCart from "./challenges/02-state/004-shopping-cart/page";
 
 export const challenges = [
   {
@@ -61,5 +62,13 @@ export const challenges = [
     description:
       "Create a reusable React component that allows users to manage product tags.",
     component: TagsManager,
+  },
+  {
+    id: 8,
+    title: "Shopping Cart",
+    level: "Medium",
+    description:
+      "Create a reusable React component that allows users to add products to a shopping cart and manage the quantities of each product in the cart.",
+    component: ShoppingCart,
   },
 ];

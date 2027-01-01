@@ -19,4 +19,20 @@ type ProductSearchProps = {
   title: string;
 };
 
-export type { Product, Order, ProductSearchProps, QuantitySelectorProps };
+export type CartProduct = {
+  id: number;
+  title: string;
+  price: number;
+};
+
+type CartItem = Omit<Product, "stock"> & {
+  quantity: number;
+};
+
+export type {
+  Product,
+  Order,
+  ProductSearchProps,
+  QuantitySelectorProps,
+  CartItem,
+};
