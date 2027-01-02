@@ -7,6 +7,7 @@ import ProductSearch from "./challenges/02-state/002-live-product-search/page";
 import TagsManager from "./challenges/02-state/003-product-tags-manager/page";
 import ShoppingCart from "./challenges/02-state/004-shopping-cart/page";
 import AddProductForm from "./challenges/02-state/005-add-product-form/page";
+import AutoSavedNote from "./challenges/03-react-hooks/001-auto-saved-note/page";
 
 export const challenges = [
   {
@@ -80,4 +81,12 @@ export const challenges = [
       "Create a reusable React component that allows users to add new products to the inventory.",
     component: AddProductForm,
   },
+  {
+    id: 10,
+    title: "Auto Saved Note",
+    level: "Easy",
+    description:
+      "Create a reusable React component that allows users to write notes and automatically saves them to local storage.",
+    component: AutoSavedNote,
+  }
 ];
