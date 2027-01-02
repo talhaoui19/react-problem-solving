@@ -8,6 +8,7 @@ import TagsManager from "./challenges/02-state/003-product-tags-manager/page";
 import ShoppingCart from "./challenges/02-state/004-shopping-cart/page";
 import AddProductForm from "./challenges/02-state/005-add-product-form/page";
 import AutoSavedNote from "./challenges/03-react-hooks/001-auto-saved-note/page";
+import CountDown from "./challenges/03-react-hooks/002-flash-sale-countdown/page";
 
 export const challenges = [
   {
@@ -88,5 +89,13 @@ export const challenges = [
     description:
       "Create a reusable React component that allows users to write notes and automatically saves them to local storage.",
     component: AutoSavedNote,
-  }
+  },
+  {
+    id: 11,
+    title: "Flash Sale Countdown",
+    level: "Medium",
+    description:
+      "Create a reusable React component that displays a countdown timer for a flash sale. The component should accept a prop for the number of seconds to count down from and display the remaining time in seconds. When the countdown reaches zero, it should display a message indicating that the sale has ended.",
+    component: CountDown,
+  },
 ];
